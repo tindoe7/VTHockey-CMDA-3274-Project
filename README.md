@@ -15,7 +15,7 @@ The two links open the same deployed app. Adding `?mode=viewer` hides the data-e
  
 ## Contents
 
-- [NHL analysis folder](#NHL-analysis-folder)
+- [NHL analysis folder](#NHL-analysis-folder-(Final-Project-Code))
 - [The tabs](#the-tabs)
 - [Game-day workflow](#game-day-workflow)
 - [Entering data](#entering-data)
@@ -32,7 +32,7 @@ The two links open the same deployed app. Adding `?mode=viewer` hides the data-e
 - [Known limitations](#known-limitations)
 - [Security](#security)
 
-## NHL analysis folder
+## NHL analysis folder (Final Project Code)
 
 This folder in the git contains all our code for the line optimization model
 for the New York Islanders, the original code used to transform the
@@ -399,7 +399,6 @@ delete from shots  where id = 70;
  
 - Time on ice is not tracked, so line stats are per 100 shot events, and GAA is per game rather than per 60 minutes.
 - Takeaways, giveaways, and faceoffs are recorded for VT players only. Opponent values in Team Stats show a dash, except faceoff %.
-- Penalties have no clock time, so power play time is unknown and shots cannot be labeled by game state. Penalties also do not follow the Summary period filter, so they appear only under All Periods.
 - Games played comes from on-ice records. A player who dressed but was never on the ice for a logged shot is not counted.
 - A goalie is attached to a shot only if the goalie's jersey was set on the On Ice tab.
 - Hits are not tracked.
