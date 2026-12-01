@@ -1,0 +1,35 @@
+nhl_player_id,jersey_num,full_name,pbp_name,position
+8478445,13,Mathew Barzal,Mathew.Barzal,F
+8480871,34,Adam Boqvist,Adam.Boqvist,D
+8475231,53,Casey Cizikas,Casey.Cizikas,F
+8477950,77,Tony DeAngelo,Tony.DeAngelo,D
+8477494,29,Jonathan Drouin,Jonathan.Drouin,F
+8477407,11,Anthony Duclair,Anthony.Duclair,F
+8485388,73,Victor Eklund,Victor.Eklund,F
+8480853,43,Liam Foudy,Liam.Foudy,F
+8483553,16,Marc Gatcomb,Marc.Gatcomb,F
+8483448,36,Isaiah George,Isaiah.George,D
+8482476,51,Emil Heineman,Emil.Heineman,F
+8481601,"10, 92",Simon Holmstrom,Simon.Holmstrom,F
+8477500,14,Bo Horvat,Bo.Horvat,F
+8477405,50,Marcus Hogberg,Marcus.Hogberg,G
+8475314,27,Anders Lee,Anders.Lee,F
+8481237,32,Kyle MacLean,Kyle.MacLean,F
+8476429,24,Scott Mayfield,Scott.Mayfield,D
+8484287,4,Cole McWard,Cole.McWard,D
+8484262,38,Travis Mitchell,Travis.Mitchell,D
+8476419,44,Jean-Gabriel Pageau,Jean-Gabriel.Pageau,F
+8475151,21,Kyle Palmieri,Kyle.Palmieri,F
+8476292,81,Ondrej Palat,Ondrej.Palat,F
+8476917,3,Adam Pelech,Adam.Pelech,D
+8477506,6,Ryan Pulock,Ryan.Pulock,D
+8484221,64,Calum Ritchie,Calum.Ritchie,F
+8479496,33,David Rittich,David.Rittich,G
+8481014,28,Alexander Romanov,Alexander.Romanov,D
+8485366,48,Matthew Schaefer,Matthew.Schaefer,D
+8475170,10,Brayden Schenn,Brayden.Schenn,F
+8485702,49,Max Shabanov,Max.Shabanov,F
+8478009,30,Ilya Sorokin,Ilya.Sorokin,G
+8477369,4,Carson Soucy,Carson.Soucy,D
+8484958,7,Maxim Tsyplakov,Maxim.Tsyplakov,F
+8481569,41,Marshall Warren,Marshall.Warren,D
